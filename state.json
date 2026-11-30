@@ -1,16 +1,6 @@
 {
   "initialized": true,
-  "current": [
-    {
-      "id": "9a92dc6e0ec5bd34a915c447",
-      "title": "Drop In Wednesday Indoor Wednesday - Indoor Walled Soccer - Cambridge Shady Hill School 12/2 · 6:30PM - 7:20PM $16/player Coed All Skills 6v6 2 spots",
-      "day": "Wednesday",
-      "time": "6:30pm",
-      "location": "Cambridge Shady Hill School",
-      "url": "https://www.volosports.com/game/b5c748f9-8cea-45c8-b3a4-8416070df18f",
-      "spots": 2
-    }
-  ],
+  "current": [],
   "lastErrorDate": null,
   "keepaliveMonth": "2026-11"
 }

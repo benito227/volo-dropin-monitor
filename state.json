@@ -1,16 +1,6 @@
 {
   "initialized": true,
-  "current": [
-    {
-      "id": "577148f6fc4c8e3a155e5aeb",
-      "title": "Drop In Today Wednesday - Men's Flag Football - Fenway Sweeney Field - Wentworth Today 12/2 · 6:30PM - 7:30PM $16/player Men All Skills 7v7 6 spots",
-      "day": "Wednesday",
-      "time": "6:30pm",
-      "location": "Wentworth",
-      "url": "https://www.volosports.com/game/f90415b7-a58d-436e-b462-fa5816368b40",
-      "spots": 6
-    }
-  ],
+  "current": [],
   "lastErrorDate": null,
   "keepaliveMonth": "2026-12"
 }

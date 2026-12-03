@@ -1,16 +1,6 @@
 {
   "initialized": true,
-  "current": [
-    {
-      "id": "1fadb4d0ece40251ee0691bc",
-      "title": "Drop In Today Thursday - Volleyball - Cambridge Cambridge Rindge & Latin School - War Memorial Recreational Center Today 12/3 · 7:15PM - 8:15PM $16/player Coed Skills (2) 6v6 1 spot",
-      "day": "Thursday",
-      "time": "7:15pm",
-      "location": "War Memorial Recreational Center",
-      "url": "https://www.volosports.com/game/08fb64f3-c440-403f-b5b2-38f6f89eccb7",
-      "spots": 1
-    }
-  ],
+  "current": [],
   "lastErrorDate": null,
   "keepaliveMonth": "2026-12"
 }

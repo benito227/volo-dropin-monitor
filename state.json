@@ -1,6 +1,16 @@
 {
   "initialized": true,
-  "current": [],
+  "current": [
+    {
+      "id": "b4fb2ea5bd9cc86a00fa5f41",
+      "title": "Drop In Today Indoor Thursday - Basketball - Cambridge Shady Hill School Today 12/10 · 7:20PM - 8:10PM $16/player Coed All Skills 5v5 1 spot",
+      "day": "Thursday",
+      "time": "7:20pm",
+      "location": "Cambridge Shady Hill School",
+      "url": "https://www.volosports.com/game/da47cd59-2c55-4fd4-9b8e-7be85526386d",
+      "spots": 1
+    }
+  ],
   "lastErrorDate": null,
   "keepaliveMonth": "2026-12"
 }

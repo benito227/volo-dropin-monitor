@@ -1,6 +1,16 @@
 {
   "initialized": true,
-  "current": [],
+  "current": [
+    {
+      "id": "12b2ff862f47bfd696cda584",
+      "title": "Drop In Today Indoor Sunday - Walled Soccer - Cambridge MIT - MAC Today 12/13 · 5PM - 5:50PM $16/player Coed Intermediate 6v6 2 spots",
+      "day": "Sunday",
+      "time": "5:00pm",
+      "location": "MAC",
+      "url": "https://www.volosports.com/game/1d4cb4bd-cd41-4e4d-91d7-9ed749535721",
+      "spots": 2
+    }
+  ],
   "lastErrorDate": null,
   "keepaliveMonth": "2026-12"
 }

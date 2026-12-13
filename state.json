@@ -1,16 +1,6 @@
 {
   "initialized": true,
-  "current": [
-    {
-      "id": "432ebe764ccb20b2a58bcfd2",
-      "title": "Drop In Today Indoor Sunday - Intermediate Indoor 6v6 Volleyball - Fenway Simmons University Today 12/13 · 2PM - 3PM $16/player Coed Intermediate 6v6 1 spot",
-      "day": "Sunday",
-      "time": "2:00pm",
-      "location": "Fenway Simmons University",
-      "url": "https://www.volosports.com/game/4958ad8f-692b-4789-942e-3a63b0b809f8",
-      "spots": 1
-    }
-  ],
+  "current": [],
   "lastErrorDate": null,
   "keepaliveMonth": "2026-12"
 }

@@ -1,25 +1,6 @@
 {
   "initialized": true,
-  "current": [
-    {
-      "id": "634234f66cc55ac3a6f38628",
-      "title": "Drop In Sunday Indoor Sunday - Volleyball - Cambridge MIT - MAC 12/20 · 6:20PM - 7:10PM $16/player Coed All Skills 6v6 3 spots",
-      "day": "Sunday",
-      "time": "6:20pm",
-      "location": "MAC",
-      "url": "https://www.volosports.com/game/687ab557-6705-4aca-ac92-abd87550d723",
-      "spots": 3
-    },
-    {
-      "id": "19da0951d1fd1709ff77d22a",
-      "title": "Drop In Tomorrow Tuesday - Basketball - Charlestown Charlestown YMCA Tomorrow 12/15 · 7PM - 8PM $16/player Coed All Skills 5v5 2 spots",
-      "day": "Tuesday",
-      "time": "7:00pm",
-      "location": "Charlestown Charlestown YMCA",
-      "url": "https://www.volosports.com/game/2df6323c-1701-47cd-b88c-8e0610c3a5c9",
-      "spots": 2
-    }
-  ],
+  "current": [],
   "lastErrorDate": null,
   "keepaliveMonth": "2026-12"
 }

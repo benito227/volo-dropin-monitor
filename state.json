@@ -1,6 +1,16 @@
 {
   "initialized": true,
-  "current": [],
+  "current": [
+    {
+      "id": "19da0951d1fd1709ff77d22a",
+      "title": "Drop In Tuesday Tuesday - Basketball - Charlestown Charlestown YMCA 12/15 · 7PM - 8PM $16/player Coed All Skills 5v5 2 spots",
+      "day": "Tuesday",
+      "time": "7:00pm",
+      "location": "Charlestown Charlestown YMCA",
+      "url": "https://www.volosports.com/game/2df6323c-1701-47cd-b88c-8e0610c3a5c9",
+      "spots": 2
+    }
+  ],
   "lastErrorDate": null,
   "keepaliveMonth": "2026-12"
 }

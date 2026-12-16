@@ -2,15 +2,6 @@
   "initialized": true,
   "current": [
     {
-      "id": "73440101c4fd04613f3e0079",
-      "title": "Drop In Tomorrow Indoor Thursday - Basketball - Cambridge Shady Hill School Tomorrow 12/17 · 9PM - 9:50PM $16/player Coed All Skills 5v5 3 spots",
-      "day": "Thursday",
-      "time": "9:00pm",
-      "location": "Cambridge Shady Hill School",
-      "url": "https://www.volosports.com/game/fd770323-80bb-47e3-bb7f-6effaf841c39",
-      "spots": 3
-    },
-    {
       "id": "dc87916b3ed67ca85ca98a38",
       "title": "Drop In Today Wednesday - Men's Flag Football - Fenway Sweeney Field - Wentworth Today 12/16 · 6:30PM - 7:30PM $16/player Men All Skills 7v7 1 spot",
       "day": "Wednesday",
@@ -27,6 +18,15 @@
       "location": "Wentworth",
       "url": "https://www.volosports.com/game/ce0eba57-76f9-458f-af80-f83d473bf114",
       "spots": 2
+    },
+    {
+      "id": "5dcc91ba00d379a36213892d",
+      "title": "Drop In Today Indoor Wednesday - Indoor Beach 6v6 Volleyball - Natick Beach House Today 12/16 · 9PM - 10PM $16/player Coed All Skills 6v6 1 spot",
+      "day": "Wednesday",
+      "time": "9:00pm",
+      "location": "Natick Beach House",
+      "url": "https://www.volosports.com/game/248d03bb-8961-4b5c-ad4a-d9e48256b369",
+      "spots": 1
     }
   ],
   "lastErrorDate": null,

@@ -1,6 +1,16 @@
 {
   "initialized": true,
-  "current": [],
+  "current": [
+    {
+      "id": "94ea1f5264a362c6e757a7fa",
+      "title": "Drop In Today Indoor Thursday - Indoor Beach 4v4 Volleyball - Natick Beach House Today 12/17 · 7:30PM - 8:30PM $16/player Coed Skills (2) 4v4 1 spot",
+      "day": "Thursday",
+      "time": "7:30pm",
+      "location": "Natick Beach House",
+      "url": "https://www.volosports.com/game/52ab6557-bc00-4132-a9e4-aedeb09f49d1",
+      "spots": 1
+    }
+  ],
   "lastErrorDate": null,
   "keepaliveMonth": "2026-12"
 }

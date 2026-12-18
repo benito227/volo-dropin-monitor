@@ -1,6 +1,25 @@
 {
   "initialized": true,
-  "current": [],
+  "current": [
+    {
+      "id": "3d32775c68a2bfcfb65fdb73",
+      "title": "Drop In Sunday Indoor Sunday - Indoor Beach Volleyball - Natick Beach House 12/20 · 12PM - 1PM $16/player Coed Skills (2) 6v6 1 spot",
+      "day": "Sunday",
+      "time": "12:00pm",
+      "location": "Natick Beach House",
+      "url": "https://www.volosports.com/game/b5797b49-8121-4a9d-8b5b-f68d4eee558a",
+      "spots": 1
+    },
+    {
+      "id": "befead94f666226f60e45566",
+      "title": "Drop In Wednesday Indoor Wednesday - Indoor Beach 6v6 Volleyball - Natick Beach House 1/13 · 9PM - 10PM $16/player Coed All Skills 6v6 1 spot",
+      "day": "Wednesday",
+      "time": "9:00pm",
+      "location": "Natick Beach House",
+      "url": "https://www.volosports.com/game/08d16604-003f-4999-80f8-c29ea7bb5636",
+      "spots": 1
+    }
+  ],
   "lastErrorDate": null,
   "keepaliveMonth": "2026-12"
 }
